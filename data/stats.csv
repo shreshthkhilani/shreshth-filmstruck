@@ -1,11 +1,11 @@
 stat,key,value
-watch_year,ALL_TIME,428
-watch_year,2026,144
+watch_year,ALL_TIME,429
+watch_year,2026,145
 watch_year,2025,108
 watch_year,2024,172
 watch_year,2023,4
-runtime,known_watches,427
-runtime,total_minutes,41738
+runtime,known_watches,428
+runtime,total_minutes,41819
 director,Agnès Varda,17
 director,Alfred Hitchcock,10
 director,Satyajit Ray,9
@@ -46,6 +46,7 @@ director,Kaneto Shindō,3
 director,Masahiro Shinoda,3
 director,Michelangelo Antonioni,3
 director,Wong Kar-Wai,3
+director,Abel Ferrara,2
 director,Alice Rohrwacher,2
 director,Ang Lee,2
 director,António Reis,2
@@ -83,7 +84,6 @@ director,William Friedkin,2
 director,Wim Wenders,2
 director,Youssef Chahine,2
 director,Yurii Illienko,2
-director,Abel Ferrara,1
 director,Alan J. Pakula,1
 director,Andrzej Żuławski,1
 director,Anirban Dutta,1
@@ -249,7 +249,7 @@ director,Vishal Bhardwaj,1
 director,Wei Shujun,1
 director,Yorgos Lanthimos,1
 director,Yuval Abraham,1
-language,en,183
+language,en,184
 language,fr,67
 language,ja,36
 language,zh,21
@@ -272,7 +272,7 @@ language,hy,1
 language,ml,1
 language,no,1
 language,wo,1
-companion,Sophie,292
+companion,Sophie,293
 companion,Varnica,24
 companion,Yash,22
 companion,Lee,17
@@ -314,7 +314,7 @@ companion,Rohin,1
 companion,Sam's friends,1
 companion,Stephen,1
 location,600 Park Pl,141
-location,Home,115
+location,Home,116
 location,Metrograph,63
 location,BAM,40
 location,Film Forum,18
@@ -343,7 +343,7 @@ location,Roxy,1
 location,Sam's apartment,1
 location,Syndicated,1
 location,The Beverley Las Vegas,1
-release_decade,1980s,76
+release_decade,1980s,77
 release_decade,1990s,71
 release_decade,1960s,61
 release_decade,1970s,55
