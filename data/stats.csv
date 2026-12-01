@@ -1,11 +1,11 @@
 stat,key,value
-watch_year,ALL_TIME,429
-watch_year,2026,145
+watch_year,ALL_TIME,430
+watch_year,2026,146
 watch_year,2025,108
 watch_year,2024,172
 watch_year,2023,4
-runtime,known_watches,428
-runtime,total_minutes,41819
+runtime,known_watches,429
+runtime,total_minutes,41909
 director,Agnès Varda,17
 director,Alfred Hitchcock,10
 director,Satyajit Ray,9
@@ -130,6 +130,7 @@ director,Georges Franju,1
 director,Gina Leibrecht,1
 director,Giuseppe De Santis,1
 director,Gordon Parks Jr.,1
+director,Govindan Aravindan,1
 director,Gurinder Chadha,1
 director,Gus Van Sant,1
 director,Halina Reijn,1
@@ -267,12 +268,12 @@ language,cs,5
 language,pt,4
 language,ru,3
 language,uk,3
+language,ml,2
 language,da,1
 language,hy,1
-language,ml,1
 language,no,1
 language,wo,1
-companion,Sophie,293
+companion,Sophie,294
 companion,Varnica,24
 companion,Yash,22
 companion,Lee,17
@@ -314,7 +315,7 @@ companion,Rohin,1
 companion,Sam's friends,1
 companion,Stephen,1
 location,600 Park Pl,141
-location,Home,116
+location,Home,117
 location,Metrograph,63
 location,BAM,40
 location,Film Forum,18
@@ -346,7 +347,7 @@ location,The Beverley Las Vegas,1
 release_decade,1980s,77
 release_decade,1990s,71
 release_decade,1960s,61
-release_decade,1970s,55
+release_decade,1970s,56
 release_decade,2020s,43
 release_decade,2000s,40
 release_decade,1950s,33
