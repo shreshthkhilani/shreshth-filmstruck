@@ -1,11 +1,11 @@
 stat,key,value
-watch_year,ALL_TIME,433
-watch_year,2026,149
+watch_year,ALL_TIME,434
+watch_year,2026,150
 watch_year,2025,108
 watch_year,2024,172
 watch_year,2023,4
-runtime,known_watches,432
-runtime,total_minutes,42202
+runtime,known_watches,433
+runtime,total_minutes,42264
 director,Agnès Varda,17
 director,Alfred Hitchcock,10
 director,Satyajit Ray,9
@@ -36,6 +36,7 @@ director,Robert Altman,4
 director,Todd Haynes,4
 director,Tsai Ming-liang,4
 director,Andrei Tarkovsky,3
+director,Chris Marker,3
 director,Edward Yang,3
 director,Francis Ford Coppola,3
 director,Jean Cocteau,3
@@ -52,7 +53,6 @@ director,Ang Lee,2
 director,António Reis,2
 director,Barry Sonnenfeld,2
 director,Carl Theodor Dreyer,2
-director,Chris Marker,2
 director,Elaine May,2
 director,Emeric Pressburger,2
 director,Fritz Lang,2
@@ -253,7 +253,7 @@ director,Wei Shujun,1
 director,Yorgos Lanthimos,1
 director,Yuval Abraham,1
 language,en,187
-language,fr,67
+language,fr,68
 language,ja,36
 language,zh,21
 language,de,15
@@ -275,7 +275,7 @@ language,da,1
 language,hy,1
 language,no,1
 language,wo,1
-companion,Sophie,297
+companion,Sophie,298
 companion,Varnica,24
 companion,Yash,22
 companion,Lee,17
@@ -317,7 +317,7 @@ companion,Rohin,1
 companion,Sam's friends,1
 companion,Stephen,1
 location,600 Park Pl,141
-location,Home,120
+location,Home,121
 location,Metrograph,63
 location,BAM,40
 location,Film Forum,18
@@ -352,7 +352,7 @@ release_decade,1960s,62
 release_decade,1970s,57
 release_decade,2020s,43
 release_decade,2000s,40
-release_decade,1950s,33
+release_decade,1950s,34
 release_decade,1940s,19
 release_decade,2010s,13
 release_decade,1930s,12
