@@ -1,14 +1,14 @@
 stat,key,value
-watch_year,ALL_TIME,434
-watch_year,2026,150
+watch_year,ALL_TIME,436
+watch_year,2026,152
 watch_year,2025,108
 watch_year,2024,172
 watch_year,2023,4
-runtime,known_watches,433
-runtime,total_minutes,42264
+runtime,known_watches,435
+runtime,total_minutes,42471
 director,Agnès Varda,17
 director,Alfred Hitchcock,10
-director,Satyajit Ray,9
+director,Satyajit Ray,10
 director,Jafar Panahi,8
 director,Werner Herzog,8
 director,Dario Argento,7
@@ -250,9 +250,10 @@ director,Vera Drew,1
 director,Vincent Gallo,1
 director,Vishal Bhardwaj,1
 director,Wei Shujun,1
+director,Woody Allen,1
 director,Yorgos Lanthimos,1
 director,Yuval Abraham,1
-language,en,187
+language,en,188
 language,fr,68
 language,ja,36
 language,zh,21
@@ -261,8 +262,8 @@ language,it,15
 language,fa,13
 language,hi,11
 language,es,10
+language,bn,9
 language,cn,9
-language,bn,8
 language,ko,7
 language,sv,7
 language,ar,5
@@ -275,7 +276,7 @@ language,da,1
 language,hy,1
 language,no,1
 language,wo,1
-companion,Sophie,298
+companion,Sophie,300
 companion,Varnica,24
 companion,Yash,22
 companion,Lee,17
@@ -286,9 +287,9 @@ companion,Jack,12
 companion,Javishth,8
 companion,Sunita,8
 companion,Sanjay,7
-companion,Berna,5
+companion,Berna,6
+companion,Ted,6
 companion,Kunal,5
-companion,Ted,5
 companion,Cecilia,4
 companion,Gabriel,3
 companion,Gavi,3
@@ -313,12 +314,15 @@ companion,Eital,1
 companion,James,1
 companion,Jocelyn,1
 companion,Meg,1
+companion,Nina,1
+companion,Nora,1
 companion,Rohin,1
+companion,Ruth,1
 companion,Sam's friends,1
 companion,Stephen,1
 location,600 Park Pl,141
 location,Home,121
-location,Metrograph,63
+location,Metrograph,64
 location,BAM,40
 location,Film Forum,18
 location,Lee and Isabel's Apartment,8
@@ -345,11 +349,12 @@ location,Prince Charles Cinema,1
 location,Roxy,1
 location,Sam's apartment,1
 location,Syndicated,1
+location,Ted and Berna's house,1
 location,The Beverley Las Vegas,1
 release_decade,1980s,77
-release_decade,1990s,72
+release_decade,1990s,73
 release_decade,1960s,62
-release_decade,1970s,57
+release_decade,1970s,58
 release_decade,2020s,43
 release_decade,2000s,40
 release_decade,1950s,34
